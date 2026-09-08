@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: student-crud-api
+  data:
+    mongodb:
+      # PASTE YOUR MONGODB ATLAS CONNECTION STRING HERE.
+      # It looks like:
+      # mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/studentdb?retryWrites=true&w=majority
+      #
+      # - "studentdb" is the database name. It does NOT need to exist
+      #   beforehand - MongoDB creates it automatically the first time
+      #   you save a document into it.
+      # - Replace <username> and <password> with the database user you
+      #   create in Atlas (NOT your Atlas login email/password).
+      uri: mongodb+srv://mohsinbehzad14_db_user:07WxHXAh6k7M15rG@stellabe.dwufcks.mongodb.net/?appName=stellaBE
+
+server:
+  port: 8080

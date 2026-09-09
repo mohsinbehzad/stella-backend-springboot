@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: secure-employee-api
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/securedb?retryWrites=true&w=majority}
+
+server:
+  port: 8080
+
+# JWT configuration. The secret key is what signs and verifies every
+# token - anyone with this key could forge valid tokens, so in a real
+# app it belongs in an environment variable, never committed to git.
+# expiration is in milliseconds: 86400000 = 24 hours.
+jwt:
+  secret: ${JWT_SECRET:this-is-a-demo-secret-key-change-it-before-real-use-1234567890}
+  expiration: 86400000
+
+logging:
+  level:
+    root: INFO
+    com.example.demo: DEBUG

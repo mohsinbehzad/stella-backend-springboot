@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: patient-crud-api
+  data:
+    mongodb:
+      # PASTE YOUR MONGODB ATLAS CONNECTION STRING HERE.
+      # mongodb+srv://<username>:<password>@<cluster>.mongodb.net/patientdb?retryWrites=true&w=majority
+      #
+      # "patientdb" is the database name - it's created automatically
+      # the first time a patient is saved. Replace <username> and
+      # <password> with your Atlas DATABASE user (not your Atlas login).
+      uri: ${MONGODB_URI}
+server:
+  port: 8080

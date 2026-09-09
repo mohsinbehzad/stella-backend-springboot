@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: employee-crud-api
+  data:
+    mongodb:
+      # PASTE YOUR MONGODB ATLAS CONNECTION STRING HERE (see Week 3 setup)
+      uri: ${MONGODB_URI:mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/employeedb?retryWrites=true&w=majority}
+
+server:
+  port: 8080
+
+# LOGGING configuration - controls how much detail gets printed to the
+# console. Setting our own package to DEBUG lets us see our custom log
+# statements, while keeping Spring's internal logs at the default INFO
+# level so the console isn't flooded with framework noise.
+logging:
+  level:
+    root: INFO
+    com.example.employeecrud: DEBUG
+  pattern:
+    console: "%d{HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
